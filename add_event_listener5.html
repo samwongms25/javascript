@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>event-listener</title>
+</head>
+<body>
+  
+<button id="myButton">Lemy Click me</button>
+<h1 id = "m" style="color: blue; margin: 250px; font-size:100px;">original message</h1>
+
+<script>
+  // 2. Select the elements
+  const button = document.getElementById("myButton");
+  const message = document.getElementById("m");
+
+  // 3. Attach the event listener
+  button.addEventListener("click", function () {
+    message.textContent = "Button clicked!";
+  });
+</script>
+
+</body>
+</html>
