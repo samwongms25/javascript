@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta http-equiv="X-UA-Compatible" content="ie=edge">
+<meta name="Description" content="Enter your description here"/>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/4.6.0/css/bootstrap.min.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+<link rel="stylesheet">
+<title></title>
+</head>
+<body>
+    <form>
+    <label for="username">Fill in your name:</label>
+    <input id="username" name="username" type="text" required />
+
+    <button type="submit">Submit</button>
+    </form>
+    
+
+    
+
+    <script>
+      const beepSound = new Audio("./beep.mp3");
+
+       document.addEventListener("DOMContentLoaded", onPageLoad);
+       function onPageLoad(){
+          let myForm = document.querySelector("form");
+            
+            myForm.addEventListener("submit", onSubmit);
+          }
+
+       function onSubmit(w){
+        function playBeep () {
+              beepSound.currentTime = 0; 
+              beepSound.play();
+            }
+            playBeep();
+        console.log("form submitted");
+        w.preventDefault();
+        console.log("after prevent default");
+       }
+
+
+     </script>           
+
+
+
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.5.1/jquery.slim.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.16.1/umd/popper.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/4.6.0/js/bootstrap.min.js"></script>
+</body>
+</html>

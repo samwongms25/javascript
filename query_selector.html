@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta http-equiv="X-UA-Compatible" content="ie=edge">
+<meta name="Description" content="Enter your description here"/>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/4.6.0/css/bootstrap.min.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+<link rel="stylesheet">
+<title></title>
+</head>
+<body>
+    <h1 style="color: red; font-size: 80px; margin: 60px; font-family: fantasy; font-weight: bolder; font-style: oblique;">Original text</h1>
+    <div>
+        <h2>h2 text between first div</h2>
+        <p>p text between first div</p>
+        <h1>h1 text between first div</h1>
+        <span>span text between first div</span>
+    </div>
+
+    <div>second DIV This second paragraph will remain unchanged.</div>
+
+    <div id = 'head'>
+        <h1>DIV ID = HEADER third between div paragraph "h1"</h1>
+        <p>ID = HEADER third between div "p"</p>
+        <h2>ID = HEADER third between div "h2"</h2>
+        <h3>ID = HEADER third between div "h3"</h3>
+        <p>ID = HEADER third between div "p"</p>
+    </div>
+    
+
+    <script>
+        const head = document.querySelector('div');
+        const he = document.querySelector('#head');
+
+            // Change its text color to blue
+        head.style.color = 'green';
+        head.style.margin = '60px';
+        he.style.color = 'yellow';
+        he.style.margin = '60px';
+        he.style.backgroundColor = 'blue';
+
+
+    </script>
+
+
+
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.5.1/jquery.slim.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.16.1/umd/popper.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/4.6.0/js/bootstrap.min.js"></script>
+</body>
+</html>
