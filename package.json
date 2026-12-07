@@ -1,0 +1,23 @@
+{
+  "name": "sam_pack",
+  "version": "1.0.0",
+  "description": "created on 7 Dec 2026 and stored under /media/sam/CRUZER/github/javascript",
+  "homepage": "https://github.com/samwongms25/javascript#readme",
+  "bugs": {
+    "url": "https://github.com/samwongms25/javascript/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/samwongms25/javascript.git"
+  },
+  "license": "ISC",
+  "author": "Sam",
+  "type": "commonjs",
+  "main": "App.js",
+  "scripts": {
+    "test": "npm run tests"
+  },
+  "dependencies": {
+    "jquery": "^4.1.0"
+  }
+}

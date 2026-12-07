@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Propagation</title>
+</head>
+<body>
+    
+    <button type="submit" id="myButton">Click me!</button>
+    <div id="container">
+        <h1>Container content</h1>
+    </div>
+    <script>
+        document.addEventListener('DOMContentLoaded', onPageLoad);
+        function onPageLoad() {
+            let myButton = document.getElementById('myButton');
+            myButton.addEventListener('click', onButtonClick);
+
+            let container = document.getElementById('container');
+            container.addEventListener('click', onContainerClick);
+
+            document.addEventListener('click', onDocumentClick);
+            window.addEventListener('click', onWindowClick);
+        }
+
+        function onButtonClick(event) {
+            console.log('Button clicked');
+        }
+        function onContainerClick(event) {
+            console.log('Container clicked');
+        }
+
+        function onDocumentClick(event) {
+            console.log('Document clicked');
+        }
+
+        function onWindowClick(event) {
+            console.log('Window clicked');
+        }
+    </script>
+</body>
+</html>
