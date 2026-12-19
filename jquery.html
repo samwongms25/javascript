@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta http-equiv="X-UA-Compatible" content="ie=edge">
+<meta name="Description" content="Enter your description here"/>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/4.6.0/css/bootstrap.min.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+<link rel="stylesheet" href="assets/css/style.css">
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+<style>
+    body {margin: 30px}
+    .custom-btn {
+      background-color: #0066cc;
+      color: #be1b29;
+      border: 10px solid #d9e789;
+      border-radius: 10px;
+      padding: 12px 24px;
+      font-size: 36px;
+      font-family: Verdana, Geneva, Tahoma, sans-serif;
+      cursor: pointer;
+      transition: background-color 0.2s ease, transform 0.1s ease;
+    }
+</style>
+<title>Jquery</title>
+</head>
+<body>
+    <h1>H1 jquery exercise </h1>
+    <p id="sam"># If you click me, color will change to red</p>
+    <p class="sam">p ...... class = sam </p>
+    <div class="sam">div ...... class = sam </div>
+    <span class="sam">span ...... class = sam src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"</span>
+    <br>
+    <br>
+    <button type="button" class="custom-btn"> click me </button>
+    <script>
+        $(document).ready(function(){
+            $("button").click (function(){
+                $("span").text("The original text is replaced by jQuery");
+                $("span").css("font-size", "40px");
+                $("#sam").css("color", "red");
+                $("h1").css("font-family", "fantasy").css("color", "blue");
+            
+                
+            });
+        });
+    </script>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.5.1/jquery.slim.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.16.1/umd/popper.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/4.6.0/js/bootstrap.min.js"></script>
+</body>
+</html>
